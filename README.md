@@ -1,18 +1,110 @@
-# 💫 About Me:
-I’m Vishal Dhakad — CSE student, <br>tech enthusiast, and aspiring full-stack developer. <br>I enjoy working on web apps, learning new tools, and improving my development skills every day.
+<div align="center">
 
+# Hi 👋, I'm Vishal Dhakad
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vishaldhakad.99) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]([www.linkedin.com/in/vishal-dhakad-b3293a301](https://www.linkedin.com/in/vishal-dhakad-b3293a301/)) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhakadv894@gmail.com) 
+### Full Stack Developer | CSE Student | Tech Enthusiast
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=vishaldhakad99&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=vishaldhakad99&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vishaldhakad99&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Building modern, responsive and scalable web applications.
+
+<p>
+  <a href="https://www.linkedin.com/in/vishal-dhakad-b3293a301/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://instagram.com/vishaldhakad.99">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:dhakadv894@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=vishaldhakad99&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+I'm **Vishal Dhakad**, a Computer Science Engineering student and aspiring Full Stack Developer passionate about building impactful digital experiences.
+
+- 💻 Interested in Full Stack Web Development.
+- 🚀 Building modern and responsive web applications.
+- 🌱 Continuously learning new technologies and improving my skills.
+- 🔐 Interested in secure, scalable and efficient application development.
+- 🤝 Open to collaboration, internships and exciting opportunities.
+
+---
+
+## 💻 Tech Stack & Tools
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb" />
+</p>
+
+### Development Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishaldhakad99&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=vishaldhakad99&theme=tokyonight&hide_border=true" />
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishaldhakad99&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=vishaldhakad99&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" />
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vishal-dhakad-b3293a301/">
+    LinkedIn
+  </a> •
+  <a href="https://instagram.com/vishaldhakad.99">
+    Instagram
+  </a> •
+  <a href="mailto:dhakadv894@gmail.com">
+    Email
+  </a>
+</p>
+
+<div align="center">
+
+### 💡 "Turning ideas into real-world applications."
+
+![Profile Views](https://komarev.com/ghpvc/?username=vishaldhakad99&label=Profile%20Views&color=blueviolet&style=flat)
+
+</div>
