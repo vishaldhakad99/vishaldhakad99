@@ -103,8 +103,4 @@ I'm **Vishal Dhakad**, a Computer Science Engineering student and aspiring Full 
 
 <div align="center">
 
-### 💡 "Turning ideas into real-world applications."
-
-![Profile Views](https://komarev.com/ghpvc/?username=vishaldhakad99&label=Profile%20Views&color=blueviolet&style=flat)
-
 </div>
