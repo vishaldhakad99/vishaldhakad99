@@ -1,0 +1,58 @@
+<svg width="880" height="120" viewBox="0 0 880 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vishal Dhakad GitHub Profile Footer">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0" y1="0" x2="880" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="880" y1="0" x2="0" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.35"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect width="880" height="120" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .footer-text {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      fill: #F8FAFC;
+      letter-spacing: 1.5px;
+    }
+    .footer-sub {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      font-size: 11.5px;
+      fill: #E2E8F0;
+      opacity: 0.9;
+    }
+  </style>
+
+  <g clip-path="url(#footerClip)">
+    <rect width="880" height="120" fill="#090D16"/>
+
+    <!-- Back Animated Wave -->
+    <path fill="url(#waveGrad2)" d="M0,45 C180,95 360,5 540,55 C700,98 800,25 880,45 L880,120 L0,120 Z">
+      <animate attributeName="d"
+        values="M0,45 C180,95 360,5 540,55 C700,98 800,25 880,45 L880,120 L0,120 Z;
+                M0,55 C200,10 380,95 560,40 C720,5 810,85 880,50 L880,120 L0,120 Z;
+                M0,45 C180,95 360,5 540,55 C700,98 800,25 880,45 L880,120 L0,120 Z"
+        dur="7s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Front Animated Wave -->
+    <path fill="url(#waveGrad1)" d="M0,62 C220,20 420,100 660,45 C770,22 830,65 880,55 L880,120 L0,120 Z">
+      <animate attributeName="d"
+        values="M0,62 C220,20 420,100 660,45 C770,22 830,65 880,55 L880,120 L0,120 Z;
+                M0,48 C210,95 430,18 650,68 C760,92 835,35 880,62 L880,120 L0,120 Z;
+                M0,62 C220,20 420,100 660,45 C770,22 830,65 880,55 L880,120 L0,120 Z"
+        dur="5.5s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- Footer Text -->
+    <text x="440" y="76" text-anchor="middle" class="footer-text">CODE  •  CREATE  •  INNOVATE  •  REPEAT</text>
+    <text x="440" y="100" text-anchor="middle" class="footer-sub">Thanks for visiting! Star a repository if something inspired you ⭐</text>
+  </g>
+</svg>
