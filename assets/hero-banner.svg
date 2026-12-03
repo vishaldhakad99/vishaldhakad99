@@ -1,0 +1,168 @@
+<svg width="880" height="250" viewBox="0 0 880 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vishal Dhakad — Full Stack Developer">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#131B36"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="25%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="75%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+      <animate attributeName="x1" values="0%;-100%;0%" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="200%;100%;200%" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="880" height="250" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 46px;
+      font-weight: 800;
+      letter-spacing: 3px;
+    }
+    .subtitle {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #94A3B8;
+      letter-spacing: 1px;
+    }
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', Consolas, Monaco, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.8px;
+    }
+    .float-slow {
+      animation: floatY 6s ease-in-out infinite;
+    }
+    .float-fast {
+      animation: floatY 4.5s ease-in-out infinite reverse;
+    }
+    .pulse-ring {
+      transform-origin: center;
+      animation: pulseOpacity 2.4s ease-in-out infinite;
+    }
+    .scan-line {
+      animation: scanMove 6s linear infinite;
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes pulseOpacity {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+    @keyframes scanMove {
+      0% { transform: translateX(-300px); }
+      100% { transform: translateX(900px); }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Background -->
+    <rect width="880" height="250" fill="url(#bgGrad)"/>
+    <rect width="880" height="250" fill="url(#gridPattern)"/>
+
+    <!-- Ambient Animated Glow Orbs -->
+    <circle cx="150" cy="60" r="190" fill="url(#orb1)">
+      <animate attributeName="cx" values="150;210;150" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;95;60" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="730" cy="195" r="210" fill="url(#orb2)">
+      <animate attributeName="cx" values="730;670;730" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="195;155;195" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top Animated Shimmer Line -->
+    <rect x="0" y="0" width="880" height="2" fill="url(#accentLine)"/>
+    <rect class="scan-line" x="0" y="0" width="220" height="2" fill="#38BDF8" opacity="0.85"/>
+
+    <!-- Outer Border -->
+    <rect x="1" y="1" width="878" height="248" rx="15" stroke="#1E293B" stroke-width="1.5"/>
+
+    <!-- Decorative Animated Code Brackets Left & Right -->
+    <g class="float-slow" opacity="0.22">
+      <text x="48" y="146" fill="#38BDF8" font-family="Consolas, monospace" font-size="88" font-weight="700">&lt;</text>
+    </g>
+    <g class="float-fast" opacity="0.22">
+      <text x="752" y="146" fill="#818CF8" font-family="Consolas, monospace" font-size="88" font-weight="700">/&gt;</text>
+    </g>
+
+    <!-- Floating Particle Dots -->
+    <circle cx="118" cy="52" r="2.2" fill="#38BDF8" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="240" cy="202" r="1.8" fill="#34D399" opacity="0.6">
+      <animate attributeName="opacity" values="0.2;0.85;0.2" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="660" cy="48" r="2" fill="#818CF8" opacity="0.7">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="775" cy="198" r="2.5" fill="#38BDF8" opacity="0.6">
+      <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Top Status Pill -->
+    <g transform="translate(302, 34)">
+      <rect width="276" height="28" rx="14" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <circle cx="18" cy="14" r="4.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="18" cy="14" r="8" stroke="#10B981" stroke-width="1.2" fill="none" class="pulse-ring"/>
+      <text x="32" y="18" class="mono" fill="#E2E8F0">OPEN TO INTERNSHIPS &amp; COLLAB</text>
+    </g>
+
+    <!-- Main Name Header -->
+    <text x="440" y="128" text-anchor="middle" class="title" fill="url(#titleGrad)">VISHAL DHAKAD</text>
+
+    <!-- Subtitle -->
+    <text x="440" y="164" text-anchor="middle" class="subtitle">
+      Full Stack Engineer  •  MERN Stack &amp; Real-Time Systems  •  B.Tech CSE '27
+    </text>
+
+    <!-- Bottom Tech Pill Bar -->
+    <g transform="translate(185, 190)">
+      <rect width="510" height="32" rx="8" fill="#0B1221" stroke="#1E293B" stroke-width="1"/>
+      <text x="255" y="20" text-anchor="middle" class="mono" fill="#38BDF8">
+        React  ·  Node.js  ·  Express  ·  MongoDB  ·  Socket.io  ·  TypeScript
+      </text>
+    </g>
+
+    <!-- Bottom Wave Line -->
+    <path d="M0 242 Q 220 230 440 242 T 880 242" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.35" fill="none">
+      <animate attributeName="d"
+        values="M0 242 Q 220 230 440 242 T 880 242;M0 242 Q 220 250 440 242 T 880 242;M0 242 Q 220 230 440 242 T 880 242"
+        dur="5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+</svg>
